@@ -5,7 +5,8 @@ export const CONTACT_INFO = {
   phone: "06 31 77 57 17",
   email: "la.kate.des.sens@gmail.com",
   location: "27410 Mesnil-en-Ouche",
-  facebookUrl: "https://www.facebook.com/lakatedessens",
+  facebookUrl:
+    "https://www.facebook.com/people/La-Kate-des-sens/61584117148125/",
   instagramUrl: "https://www.instagram.com/lakatedessens",
   tiktokUrl: "https://www.tiktok.com/@lakatedessens",
 };
@@ -24,7 +25,7 @@ export interface OfferDates {
 export const OFFERS_DATES = {
   christmas: {
     start: "2026-11-25T00:00:00+01:00",
-    end: "2026-12-25T23:59:59+01:00",
+    end: "2026-12-24T23:59:59+01:00",
   },
   newYear: {
     start: "2026-12-26T00:00:00+01:00",
