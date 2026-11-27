@@ -15,10 +15,23 @@ export const CONTACT_PARTNERSHIP = {
   laBelleVerte: "https://www.labelleverte-cosmetiquesnormands.com",
 };
 
+export interface OfferDates {
+  start: string;
+  end: string;
+}
+
+// Offset Paris : +01:00 en hiver, +02:00 en été
 export const OFFERS_DATES = {
-  newYear: "2026-01-31T23:59:59",
-  valentine: "2026-02-28T23:59:59",
-  mothersDay: "2026-05-31T23:59:59",
-  fathersDay: "2026-06-21T23:59:59",
-  christmas: "2026-12-31T23:59:59",
-};
+  christmas: {
+    start: "2026-11-25T00:00:00+01:00",
+    end: "2026-12-25T23:59:59+01:00",
+  },
+  newYear: {
+    start: "2026-12-26T00:00:00+01:00",
+    end: "2027-01-31T23:59:59+01:00",
+  },
+  valentine: {
+    start: "2027-02-01T00:00:00+01:00",
+    end: "2027-02-28T23:59:59+01:00",
+  },
+} as const satisfies Record<string, OfferDates>;

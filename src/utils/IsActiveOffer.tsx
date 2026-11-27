@@ -1,8 +1,8 @@
-const isActiveOffer = (endDate: string | Date): boolean => {
-  const now = new Date();
-  const end = typeof endDate === "string" ? new Date(endDate) : endDate;
+import type { OfferDates } from "@utils/constants";
 
-  return now <= end;
-};
+const isActiveOffer = (
+  { start, end }: OfferDates,
+  now: Date = new Date()
+): boolean => now >= new Date(start) && now <= new Date(end);
 
 export default isActiveOffer;
