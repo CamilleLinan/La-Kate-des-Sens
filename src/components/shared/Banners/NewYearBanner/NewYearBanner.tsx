@@ -6,7 +6,7 @@ import CustomAdBanner from "../CustomAdBanner/CustomAdBanner";
 
 const NewYearBanner: FC = () => {
   const now = new Date();
-  const endOfferDate = new Date("2026-01-31T23:59:59");
+  const endOfferDate = new Date("2027-01-31T23:59:59");
 
   const showOffer = now <= endOfferDate;
 
@@ -16,7 +16,7 @@ const NewYearBanner: FC = () => {
       imgSrcRight={bannerRight}
       imgAlt="new-year-banner"
       bannerType="new-year"
-      title="Résolution 2026: S’accorder du temps pour soi."
+      title="Résolution 2027: S’accorder du temps pour soi."
       subtitles={[
         <>
           Et si ce début d'année était l’occasion de <b>ralentir</b> ?
@@ -31,8 +31,8 @@ const NewYearBanner: FC = () => {
         ...(showOffer
           ? [
               <>
-                <b>Offre du moment:</b> - 20% sur{" "}
-                <strong>tous les massages</strong> jusqu'au 31 janvier 2026.
+                <b>Offre du moment:</b> -10% sur{" "}
+                <strong>tous les massages</strong> jusqu'au 31 janvier 2027.
               </>,
             ]
           : []),
