@@ -18,8 +18,8 @@ const ChristmasBanner: FC = () => {
           proches ! 🎁
         </>,
         <>
-          En ce moment, profitez de <b>10% de réduction</b> sur les massages de
-          1h et plus !
+          Pour cette occasion, profitez de <b>10% de réduction</b> sur tous les
+          massages !
         </>,
       ]}
     />
